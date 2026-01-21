@@ -125,7 +125,7 @@ The proposed system:
 - Competes with recent FL-based IDS approaches
 - Uses a **more realistic non-IID setting**
 - Combines **feature optimization + deep temporal modeling**
-- Trades maximal accuracy for **privacy, scalability, and robustness**
+- Trades maximal accuracy for **privacy**
 
 ---
 
